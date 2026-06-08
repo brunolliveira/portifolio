@@ -1,0 +1,34 @@
+{
+  "groups": [
+    {
+      "id": "languages",
+      "title": "Linguagens & Tecnologias",
+      "displayIcons": ["html5", "css3", "javascript"],
+      "items": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "id": "tools",
+      "title": "Ferramentas",
+      "displayIcons": ["git", "github", "vscode"],
+      "items": ["Git", "GitHub", "VS Code"]
+    },
+    {
+      "id": "concepts",
+      "title": "Conceitos",
+      "displayIcons": ["spark", "api", "layout"],
+      "items": [
+        "Responsividade",
+        "Consumo de APIs",
+        "CRUD",
+        "Organizacao de codigo",
+        "Logica de programacao"
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "Em aprendizado",
+      "displayIcons": ["react", "server", "database"],
+      "items": ["React", "Node.js", "Banco de Dados", "Boas praticas", "Testes"]
+    }
+  ]
+}

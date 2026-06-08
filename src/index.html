@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Seu Nome</title>
+    <meta
+      name="description"
+      content="Portfolio pessoal com apresentacao, projetos em destaque, habilidades e contato."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../public/assets/logos/logo-monogram.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles/tokens.css" />
+    <link rel="stylesheet" href="./styles/base.css" />
+    <link rel="stylesheet" href="./styles/layout.css" />
+    <link rel="stylesheet" href="./styles/components.css" />
+    <link rel="stylesheet" href="./styles/sections/header.css" />
+    <link rel="stylesheet" href="./styles/sections/hero.css" />
+    <link rel="stylesheet" href="./styles/sections/featured-projects.css" />
+    <link rel="stylesheet" href="./styles/sections/about.css" />
+    <link rel="stylesheet" href="./styles/sections/skills.css" />
+    <link rel="stylesheet" href="./styles/sections/private-projects.css" />
+    <link rel="stylesheet" href="./styles/sections/contact.css" />
+    <link rel="stylesheet" href="./styles/sections/footer.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="#inicio" aria-label="Ir para o inicio do portfolio">
+          <img
+            class="brand__logo"
+            src="../public/assets/logos/logo-monogram.svg"
+            alt=""
+            width="40"
+            height="40"
+          />
+          <span class="brand__name" data-profile-name>Seu Nome</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav-drawer"
+          data-nav-toggle
+        >
+          <span class="sr-only">Abrir menu</span>
+          <svg class="icon nav-toggle__icon nav-toggle__icon--menu" aria-hidden="true">
+            <use href="../public/assets/icons/sprite.svg#menu"></use>
+          </svg>
+          <svg class="icon nav-toggle__icon nav-toggle__icon--close" aria-hidden="true">
+            <use href="../public/assets/icons/sprite.svg#close"></use>
+          </svg>
+        </button>
+
+        <div class="site-nav__overlay" hidden data-nav-overlay></div>
+
+        <div class="site-nav__drawer" id="site-nav-drawer" data-nav-drawer>
+          <nav class="site-nav" aria-label="Navegacao principal">
+            <a class="site-nav__link is-active" href="#inicio" data-nav-link>Inicio</a>
+            <a class="site-nav__link" href="#sobre" data-nav-link>Sobre mim</a>
+            <a class="site-nav__link" href="#projetos" data-nav-link>Projetos</a>
+            <a class="site-nav__link" href="#habilidades" data-nav-link>Habilidades</a>
+            <a class="site-nav__link" href="#contato" data-nav-link>Contato</a>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="site-main" data-app-shell>
+      <p class="app-status" hidden data-app-status></p>
+
+      <section class="hero section" id="inicio" data-section>
+        <div class="container hero__grid">
+          <div class="hero__content" data-reveal>
+            <p class="eyebrow">Ola, eu sou</p>
+            <h1 class="hero__title" data-profile-name>Seu Nome</h1>
+            <p class="hero__subtitle">
+              <span data-headline>Desenvolvedor Iniciante</span>
+              <span class="hero__subtitle-strong" data-subheadline>| Portfolio de Projetos</span>
+            </p>
+            <p class="hero__description" data-summary>
+              Estou construindo minha trajetoria em tecnologia atraves de projetos
+              praticos. Aqui voce encontra alguns dos trabalhos que desenvolvi para
+              aprender, praticar e demonstrar minhas habilidades.
+            </p>
+
+            <div class="hero__meta" data-hero-meta>
+              <span class="meta-pill">
+                <svg class="icon icon--sm" aria-hidden="true">
+                  <use href="../public/assets/icons/sprite.svg#location"></use>
+                </svg>
+                <span data-location>Sao Paulo, SP</span>
+              </span>
+            </div>
+
+            <div class="button-row hero__actions" data-hero-actions></div>
+          </div>
+
+          <div class="hero__media" data-reveal>
+            <div class="hero__photo-shell">
+              <div class="hero__orb hero__orb--one" aria-hidden="true"></div>
+              <div class="hero__orb hero__orb--two" aria-hidden="true"></div>
+              <div class="hero__dots" aria-hidden="true"></div>
+              <img
+                class="hero__photo"
+                data-avatar
+                src="../public/assets/images/profile/profile-main.svg"
+                alt="Retrato ilustrativo do portfolio"
+                width="560"
+                height="560"
+              />
+              <div class="hero__badge" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24">
+                  <use href="../public/assets/icons/sprite.svg#code"></use>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured-projects section" id="projetos" data-section>
+        <div class="container">
+          <div class="featured-projects__panel">
+            <div class="section__header" data-reveal>
+              <div class="section-heading">
+                <span class="section-heading__icon" aria-hidden="true">
+                  <svg class="icon">
+                    <use href="../public/assets/icons/sprite.svg#folder"></use>
+                  </svg>
+                </span>
+                <div>
+                  <p class="eyebrow">Projetos</p>
+                  <h2 class="section-title">Projetos em destaque</h2>
+                </div>
+              </div>
+              <a class="section-link" href="#" target="_blank" rel="noreferrer" data-github-link>
+                Ver todos no GitHub
+                <svg class="icon icon--xs" aria-hidden="true">
+                  <use href="../public/assets/icons/sprite.svg#arrow-right"></use>
+                </svg>
+              </a>
+            </div>
+
+            <div class="projects-grid" data-featured-projects></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="sobre" data-section>
+        <div class="container about__grid">
+          <div class="about__content" data-reveal>
+            <div class="section-heading">
+              <span class="section-heading__icon" aria-hidden="true">
+                <svg class="icon">
+                  <use href="../public/assets/icons/sprite.svg#user"></use>
+                </svg>
+              </span>
+              <div>
+                <p class="eyebrow">Sobre mim</p>
+                <h2 class="section-title">Quem esta construindo este portfolio</h2>
+              </div>
+            </div>
+            <div class="copy-stack" data-about-paragraphs></div>
+          </div>
+
+          <aside class="about__highlights" data-highlights></aside>
+        </div>
+      </section>
+
+      <section class="skills section" id="habilidades" data-section>
+        <div class="container">
+          <div class="section__header" data-reveal>
+            <div class="section-heading">
+              <span class="section-heading__icon" aria-hidden="true">
+                <svg class="icon">
+                  <use href="../public/assets/icons/sprite.svg#code"></use>
+                </svg>
+              </span>
+              <div>
+                <p class="eyebrow">Habilidades</p>
+                <h2 class="section-title">Linguagens, ferramentas e bases de trabalho</h2>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-grid" data-skills-groups></div>
+        </div>
+      </section>
+
+      <section class="private-projects section">
+        <div class="container" data-reveal>
+          <div class="private-projects__panel">
+            <div class="private-projects__intro">
+              <div class="section-heading section-heading--compact">
+                <span class="section-heading__icon" aria-hidden="true">
+                  <svg class="icon">
+                    <use href="../public/assets/icons/sprite.svg#lock"></use>
+                  </svg>
+                </span>
+                <div>
+                  <p class="eyebrow">Em andamento</p>
+                  <h2 class="section-title">Projetos privados / estudos</h2>
+                </div>
+              </div>
+              <p>
+                Alguns projetos estao em ambiente privado por conter dados pessoais,
+                chaves de API ou informacoes ainda em organizacao. Ainda assim, eles
+                ajudam a mostrar continuidade e profundidade de estudo.
+              </p>
+            </div>
+
+            <div class="private-projects__list" data-private-projects></div>
+          </div>
+
+          <p class="private-projects__note">
+            Posso compartilhar mais detalhes e demonstracoes desses projetos em uma conversa.
+          </p>
+        </div>
+      </section>
+
+      <section class="contact section" id="contato" data-section>
+        <div class="container contact__panel">
+          <div class="contact__content" data-reveal>
+            <div class="section-heading">
+              <span class="section-heading__icon" aria-hidden="true">
+                <svg class="icon">
+                  <use href="../public/assets/icons/sprite.svg#mail"></use>
+                </svg>
+              </span>
+              <div>
+                <p class="eyebrow">Contato</p>
+                <h2 class="section-title">Vamos conversar?</h2>
+              </div>
+            </div>
+
+            <p class="contact__intro" data-contact-intro>
+              Estou aberto a oportunidades, indicacoes e novas conexoes. Sera um prazer
+              trocar uma ideia.
+            </p>
+
+            <div class="contact-actions" data-contact-actions></div>
+          </div>
+
+          <div class="contact__visual" aria-hidden="true" data-reveal>
+            <img
+              class="contact__illustration"
+              src="../public/assets/images/ui/contact-illustration.svg"
+              alt=""
+              width="460"
+              height="320"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p>&copy; <span data-footer-year>2026</span> <span data-profile-name>Seu Nome</span>. Todos os direitos reservados.</p>
+        <div class="site-footer__links" data-footer-links></div>
+      </div>
+    </footer>
+
+    <div class="sr-only" id="copy-feedback" aria-live="polite" data-copy-feedback></div>
+
+    <template id="paragraph-template">
+      <p data-paragraph></p>
+    </template>
+
+    <template id="action-link-template">
+      <a class="button" data-action-link>
+        <span class="button__icon" aria-hidden="true">
+          <svg class="icon icon--sm">
+            <use data-icon-use></use>
+          </svg>
+        </span>
+        <span data-action-label></span>
+      </a>
+    </template>
+
+    <template id="inline-link-template">
+      <a class="inline-link" data-inline-link>
+        <span data-inline-label></span>
+        <svg class="icon icon--xs" aria-hidden="true">
+          <use href="../public/assets/icons/sprite.svg#arrow-right"></use>
+        </svg>
+      </a>
+    </template>
+
+    <template id="project-card-template">
+      <article class="project-card card" data-reveal>
+        <div class="project-card__image-wrap">
+          <img class="project-card__image" data-project-image src="" alt="" loading="lazy" />
+        </div>
+        <div class="project-card__body">
+          <h3 data-project-title></h3>
+          <p class="project-card__description" data-project-description></p>
+          <dl class="meta-list">
+            <div class="meta-row">
+              <dt>Tecnologias:</dt>
+              <dd data-project-technologies></dd>
+            </div>
+            <div class="meta-row">
+              <dt>Aprendizados:</dt>
+              <dd data-project-learnings></dd>
+            </div>
+          </dl>
+          <div class="card-links" data-project-links></div>
+        </div>
+      </article>
+    </template>
+
+    <template id="highlight-item-template">
+      <article class="highlight-item" data-reveal>
+        <div class="highlight-item__icon" aria-hidden="true">
+          <svg class="icon">
+            <use data-icon-use></use>
+          </svg>
+        </div>
+        <div class="highlight-item__body">
+          <h3 data-highlight-title></h3>
+          <p data-highlight-description></p>
+        </div>
+      </article>
+    </template>
+
+    <template id="skill-group-template">
+      <article class="skill-group" data-reveal>
+        <div class="skill-group__header">
+          <div class="skill-group__icons" data-skill-icons></div>
+          <h3 data-skill-title></h3>
+        </div>
+        <ul class="stack-list" data-skill-items></ul>
+      </article>
+    </template>
+
+    <template id="private-project-template">
+      <article class="private-project" data-reveal>
+        <div class="private-project__icon" aria-hidden="true">
+          <svg class="icon">
+            <use data-icon-use></use>
+          </svg>
+        </div>
+        <h3 data-private-title></h3>
+        <p class="private-project__stack" data-private-stack></p>
+        <p class="private-project__status" data-private-status></p>
+      </article>
+    </template>
+
+    <template id="footer-link-template">
+      <a class="site-footer__link" data-footer-link></a>
+    </template>
+
+    <script type="module" src="./scripts/main.js"></script>
+  </body>
+</html>

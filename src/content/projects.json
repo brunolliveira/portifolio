@@ -1,0 +1,57 @@
+{
+  "featured": [
+    {
+      "slug": "controle-de-tarefas",
+      "title": "Controle de Tarefas",
+      "description": "Aplicacao para criar, editar, concluir e excluir tarefas do dia a dia.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "learnings": ["Manipulacao do DOM", "localStorage", "organizacao de codigo"],
+      "repositoryUrl": "https://github.com/seuusuario/task-manager",
+      "demoUrl": "https://seuusuario.github.io/task-manager",
+      "image": "../public/assets/images/projects/project-task-manager-cover.svg",
+      "alt": "Interface de um aplicativo de controle de tarefas com lista e status."
+    },
+    {
+      "slug": "controle-de-gastos",
+      "title": "Controle de Gastos",
+      "description": "Sistema para registrar entradas e saidas, categorizar e visualizar saldo.",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "learnings": ["Arrays", "calculos", "graficos com dados"],
+      "repositoryUrl": "https://github.com/seuusuario/expense-tracker",
+      "demoUrl": "https://seuusuario.github.io/expense-tracker",
+      "image": "../public/assets/images/projects/project-expense-tracker-cover.svg",
+      "alt": "Painel escuro de controle de gastos com indicadores e grafico circular."
+    },
+    {
+      "slug": "clima-agora",
+      "title": "Clima Agora",
+      "description": "Aplicacao que consulta a previsao do tempo utilizando uma API publica.",
+      "technologies": ["HTML", "CSS", "JavaScript", "API"],
+      "learnings": ["Consumo de API", "fetch", "tratamento de JSON"],
+      "repositoryUrl": "https://github.com/seuusuario/weather-app",
+      "demoUrl": "https://seuusuario.github.io/weather-app",
+      "image": "../public/assets/images/projects/project-weather-now-cover.svg",
+      "alt": "Tela de um aplicativo de clima com temperatura, cidade e previsao semanal."
+    }
+  ],
+  "private": [
+    {
+      "title": "Sistema de Financas Pessoais",
+      "stack": ["React", "Node.js", "MongoDB"],
+      "status": "Em desenvolvimento",
+      "icon": "monitor"
+    },
+    {
+      "title": "API RESTful de Tarefas",
+      "stack": ["Node.js", "Express", "MongoDB"],
+      "status": "Em testes",
+      "icon": "shield"
+    },
+    {
+      "title": "E-commerce Simples",
+      "stack": ["React", "Context API"],
+      "status": "Em desenvolvimento",
+      "icon": "shopping-cart"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+.skill-group {
+  padding: var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.68);
+  box-shadow: var(--shadow-sm);
+}
+
+.skill-group__header {
+  display: grid;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.skill-group__icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+.skill-group__icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border: 1px solid rgba(47, 107, 255, 0.14);
+  border-radius: 0.95rem;
+  color: var(--color-accent);
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.skill-group h3 {
+  font-size: 1.15rem;
+}

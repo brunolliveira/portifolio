@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" role="img" aria-labelledby="contact-title">
+  <title id="contact-title">Ilustracao placeholder de contato com laptop e mensagens</title>
+  <g fill="none" stroke="#2F6BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M95 244h176l18 30H77l18-30Z"/>
+    <rect x="110" y="96" width="146" height="148" rx="14"/>
+    <path d="M126 114h114M126 132h64"/>
+    <path d="M162 274h42"/>
+    <path d="M286 86h100a14 14 0 0 1 14 14v58a14 14 0 0 1-14 14h-68l-28 24v-24h-4a14 14 0 0 1-14-14V100a14 14 0 0 1 14-14Z"/>
+    <path d="M308 116h52M308 136h36"/>
+    <path d="M72 250c0-34-24-54-50-54v54"/>
+    <path d="M22 250h66"/>
+    <path d="M40 194v-20"/>
+    <path d="M30 174h20"/>
+    <path d="M348 72c0-18 12-30 28-30s28 12 28 28-11 26-25 26h-11l-20 16v-16"/>
+    <path d="M360 60h12M360 74h24"/>
+  </g>
+</svg>

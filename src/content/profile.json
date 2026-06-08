@@ -1,0 +1,39 @@
+{
+  "name": "Bruno Oliveira",
+  "shortName": "BO",
+  "headline": "Desenvolvedor Júnior",
+  "subheadline": "Portfólio de Projetos",
+  "summary": "Estou construindo minha trajetoria em tecnologia atraves de projetos práticos. Aqui você encontra trabalhos feitos para aprender, praticar e demonstrar minhas habilidades com clareza.",
+  "location": "Rio de Janeiro, RJ",
+  "email": "brunolliveira@email.com",
+  "resumeUrl": "../public/assets/documents/cv/seu-cv-placeholder.pdf",
+  "avatarAsset": "../public/assets/images/profile/profile-main.svg",
+  "socialLinks": {
+    "github": "https://github.com/brunolliveira",
+    "linkedin": "https://www.linkedin.com/in/brunolliveira"
+  },
+  "aboutParagraphs": [
+    "Sou uma pessoa em início de carreira na área de tecnologia. Ainda não tenho experiência profissional formal, mas venho estudando e desenvolvendo projetos próprios para praticar lógica, programacao e criação de interfaces.",
+    "Tenho dedicado tempo a aprender JavaScript moderno, consumo de APIs, organizacao de código e ferramentas como Git e GitHub. Gosto de transformar estudo em entregas visiveis e funcionais.",
+    "Meu objetivo e conquistar a primeira oportunidade e seguir evoluindo em um ambiente onde eu possa aprender rápido, contribuir com consistência e crescer junto com o time."
+  ],
+  "highlights": [
+    {
+      "title": "Foco",
+      "description": "Evoluir com consistencia e transformar conhecimento em soluções reais.",
+      "icon": "target"
+    },
+    {
+      "title": "Estudando agora",
+      "description": "JavaScript, React, Node.js e fundamentos de banco de dados.",
+      "icon": "book-open"
+    },
+    {
+      "title": "Objetivo",
+      "description": "Conquistar a primeira oportunidade e crescer junto com um time forte.",
+      "icon": "rocket"
+    }
+  ],
+  "contactIntro": "Estou aberto a oportunidades, indicações e novas conexoes. Será um prazer trocar uma ideia!",
+  "footerYear": 2026
+}

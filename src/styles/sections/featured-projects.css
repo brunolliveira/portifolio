@@ -1,0 +1,60 @@
+.featured-projects {
+  padding-top: var(--space-xl);
+}
+
+.featured-projects__panel {
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.82), rgba(255, 255, 255, 0.94)),
+    var(--color-surface);
+  box-shadow: var(--shadow-md);
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition:
+    transform var(--transition-base),
+    box-shadow var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.project-card:hover,
+.project-card:focus-within {
+  transform: translateY(-6px);
+  border-color: var(--color-border-strong);
+  box-shadow: var(--shadow-lg);
+}
+
+.project-card__image-wrap {
+  min-height: 220px;
+  background:
+    linear-gradient(135deg, rgba(47, 107, 255, 0.1), rgba(16, 32, 63, 0.01)),
+    var(--color-surface-alt);
+}
+
+.project-card__image {
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-card__body {
+  display: grid;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+}
+
+.project-card__body h3 {
+  font-size: 1.45rem;
+}
+
+.project-card__description {
+  color: var(--color-text-muted);
+}
+
+.card-links {
+  margin-top: var(--space-2xs);
+}
