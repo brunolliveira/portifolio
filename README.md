@@ -13,4 +13,4 @@ Repositorio base para a construcao de uma landing page de portfolio pessoal.
 
 ## Proximo passo
 
-Usar a documentacao em `docs/design/` para evoluir a home com identidade visual, conteudo real e implementacao responsiva.
+Substituir os placeholders em `src/content/` e `public/assets/` por conteudo, imagens e curriculo finais para preparar a publicacao do portfolio.
